@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "LrnNest",
+    "slug": "lrnnest-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0ea5e9"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lrnnest.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0ea5e9"
+      },
+      "package": "com.lrnnest.mobile"
+    }
+  }
+}

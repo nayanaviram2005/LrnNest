@@ -1,0 +1,9 @@
+{
+  "name": "LrnNest",
+  "short_name": "LrnNest",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221a3a",
+  "theme_color": "#221a3a",
+  "icons": [{ "src": "/owl.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
